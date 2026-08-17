@@ -1,0 +1,5 @@
+[
+  { "id": "BJ01", "name": "北京旗舰店",  "floating_coeff": 1.02, "recycle_coeff": 0,    "safety_line_grams": 200.0, "gift_allowance": 50.0, "max_gift_allowance": 200.0 },
+  { "id": "SH01", "name": "上海徐汇店",  "floating_coeff": 1.05, "recycle_coeff": 0.97, "safety_line_grams": 150.0, "gift_allowance": 30.0, "max_gift_allowance": 150.0 },
+  { "id": "GZ01", "name": "广州天河店",  "floating_coeff": 1.00, "recycle_coeff": 0,    "safety_line_grams": 120.0, "gift_allowance": 20.0, "max_gift_allowance": 100.0 }
+]

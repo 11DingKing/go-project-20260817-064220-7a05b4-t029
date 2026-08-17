@@ -1,0 +1,8 @@
+[
+  { "store_id": "BJ01", "tier_id": "t1", "grams": 80.0 },
+  { "store_id": "BJ01", "tier_id": "t2", "grams": 100.0 },
+  { "store_id": "BJ01", "tier_id": "t3", "grams": 30.0 },
+  { "store_id": "SH01", "tier_id": "t1", "grams": 40.0 },
+  { "store_id": "SH01", "tier_id": "t2", "grams": 60.0 },
+  { "store_id": "GZ01", "tier_id": "t1", "grams": 90.0 }
+]

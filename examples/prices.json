@@ -1,0 +1,18 @@
+{
+  "price": {
+    "benchmark": 500.0,
+    "recycle_coeff": 0.98,
+    "min_threshold": 300.0,
+    "max_threshold": 800.0
+  },
+  "tax": {
+    "name": "2026黄金税收新政",
+    "vat_rate": 0.13,
+    "consumption_rate": 0.05
+  },
+  "tiers": [
+    { "id": "t1", "name": "5g以下轻巧款", "min_grams": 0,   "max_grams": 5,   "markup_per_gram": 12.0, "work_fee_per_gram": 8.0, "loss_rate": 0.02 },
+    { "id": "t2", "name": "5-20g常规款",  "min_grams": 5,   "max_grams": 20,  "markup_per_gram": 8.0,  "work_fee_per_gram": 6.0, "loss_rate": 0.015 },
+    { "id": "t3", "name": "20g以上重磅款", "min_grams": 20,  "max_grams": 100, "markup_per_gram": 5.0,  "work_fee_per_gram": 4.0, "loss_rate": 0.01 }
+  ]
+}
